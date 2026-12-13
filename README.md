@@ -12,6 +12,7 @@ Covers **GS 1–4, Essay**, and the **Anthropology, History and Geography** opti
 | `model-answer` | "/model-answer", "how would a topper answer this?" | Exam-realistic answer within the real word and time limit, with structure notes and keywords to underline |
 | `ethics-example` | "/ethics-example integrity in procurement" | Topic-matched, fact-checked real-life examples for GS4 and Essay — from your own collection if you share one |
 | `pyq-drill` | "/pyq-drill", "weekly review" | Daily timed PYQ → evaluation → optional tracker log → spaced re-attempts → weekly review and mentor overview |
+| `make-questions` | "/make-questions" + an article link, "today's probable questions" | Turns any article or topic into UPSC-pattern questions for every paper it genuinely fits (GS 1–4, Essay, optional) with a demand key; or scans the last day's news and ranks probable Mains 2027 questions by PYQ trends |
 | `pyq-trends` | "/pyq-trends", "predict topics for 2027" | Builds a tagged PYQ database (2013–2026), reports patterns (including the real share of questions with a hidden demand), produces likelihood-tiered topic predictions with question families, back-tests them, and audits prediction documents |
 | `mains-style-guide` | loaded automatically | The shared rulebook: paper formats, 3-layer demand decoding, house answer frameworks for every GS subject, Essay and case-study frameworks, optional-subject standards, scoring calibration |
 
@@ -33,7 +34,7 @@ In Claude Code:
 
 ## What it connects to and what it sends
 
-- **Web search** — to verify facts, current data and examples, and to fetch official UPSC question papers.
+- **Web search** — to verify facts, current data and examples, fetch official UPSC question papers, and (in `make-questions`) read articles you give it or scan the last day's news.
 - **Google Drive (optional, only if you point it to a folder)** — to read your own study material for benchmarks.
 - **Google Sheets (optional, only after you agree)** — to create and update a progress tracker in your own Google account. It stores the student names or nicknames you choose, scores, error tags and the PYQ database.
 

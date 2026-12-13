@@ -24,6 +24,7 @@ Used by evaluate-answer (logging), pyq-drill (drills, re-attempts, reviews) and 
 | `Dashboard` | Student, Optional, Drills done, Avg % of max, Last 7 drills avg %, Hidden-demand catch rate, Most frequent error tag, Notes |
 | one tab per student, named as the user chooses | Date, Paper, Q_ID, Question, Marks, Words_Written, Time_Min, Explicit_Demand (Y/P/N), Hidden_Demand (Y/P/N/NA), Score, Max, Band, Error_Tags, Strongest_Point, Fix_Next, Reattempt_Due, Reattempt_Score, Notes |
 | `PYQ_DB` | Year, Paper, QNo, Marks, Words, Question, Directive, Syllabus_Topic, Micro_Topic, Static_Dynamic, Trigger_Event, Hidden_Demand, Hidden_Type, Theme_Tags, Prediction_Hit, Source |
+| `Question_Bank` | Date, Source, Paper, Marks, Words, Question, Angle (static/analytical/trigger), Hidden_Device, Tier, Key, Used_In_Drill |
 | `Predictions` | Run_Date, Target_Year, Paper, Micro_Topic, Tier, Rationale, Times_Asked_2013-26, Last_Asked, Current_Trigger, Question_Family, Outcome, Notes |
 
 Seed `PYQ_DB` with the Mains 2026 questions from `pyq-trends/references/pyq-2026.md` when creating it.

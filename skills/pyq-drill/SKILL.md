@@ -15,7 +15,8 @@ Works with or without a tracker. With a tracker (see `mains-style-guide/referenc
    1. A re-attempt that is due (`Reattempt_Due` ≤ today and `Reattempt_Score` empty)
    2. A topic matching the student's most frequent error tag or weakest paper
    3. A `High` tier topic from the `Predictions` tab (if pyq-trends has been run)
-   4. Otherwise rotate papers: GS1 → GS2 → GS3 → GS4 → Optional → Essay brainstorm (one day a week)
+   4. An unused question from the `Question_Bank` tab (made by `make-questions`) when relevant PYQs are exhausted
+   5. Otherwise rotate papers: GS1 → GS2 → GS3 → GS4 → Optional → Essay brainstorm (one day a week)
    Source the question from `PYQ_DB` if present; otherwise fetch it from the official UPSC paper (or `pyq-trends/references/pyq-2026.md` for 2026) and, if a tracker exists, add it to `PYQ_DB`.
 3. **Post the drill**: question, marks, word limit, time (7 min / 11 min / 15 min for a case study), and one line on what the question tests — **without** revealing the hidden demand (spotting it is part of the test).
 4. **When the answer arrives** (typed or photo), run the `evaluate-answer` skill in full.
