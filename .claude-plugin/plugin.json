@@ -1,0 +1,11 @@
+{
+  "name": "smash-pyq-mains-mentor",
+  "displayName": "Smash PYQ — UPSC Mains Mentor",
+  "version": "1.0.0",
+  "description": "UPSC CSE Mains mentor: realistic, topper-benchmarked evaluation of typed or handwritten answers (explicit, hidden and scope demands), exam-length model answers, verified ethics examples, daily PYQ drills with optional Google Sheets tracking, and back-tested PYQ topic prediction. Covers GS 1-4, Essay, and the Anthropology, History and Geography optionals.",
+  "author": { "name": "Srinath Jheddu", "url": "https://github.com/Srinathjheddu" },
+  "homepage": "https://github.com/Srinathjheddu/smash-pyq-mains-mentor",
+  "repository": "https://github.com/Srinathjheddu/smash-pyq-mains-mentor",
+  "license": "MIT",
+  "keywords": ["upsc", "civil-services", "mains", "answer-writing", "pyq", "ethics", "mentoring", "education"]
+}

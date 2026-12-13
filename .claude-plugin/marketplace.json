@@ -1,0 +1,15 @@
+{
+  "name": "smash-pyq",
+  "description": "Smash PYQ — Claude plugins for UPSC Civil Services preparation.",
+  "owner": {
+    "name": "Srinath Jheddu",
+    "url": "https://github.com/Srinathjheddu"
+  },
+  "plugins": [
+    {
+      "name": "smash-pyq-mains-mentor",
+      "source": "./",
+      "description": "UPSC CSE Mains mentor: topper-benchmarked answer evaluation, model answers, ethics examples, PYQ drills and back-tested topic prediction."
+    }
+  ]
+}
