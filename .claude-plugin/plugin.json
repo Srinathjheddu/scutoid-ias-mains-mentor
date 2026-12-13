@@ -1,7 +1,7 @@
 {
   "name": "scutoid-ias-mains-mentor",
   "displayName": "Scutoid IAS Mains Mentor",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "UPSC CSE Mains mentor: realistic, topper-benchmarked evaluation of typed or handwritten answers (explicit, hidden and scope demands), exam-length model answers, UPSC-pattern questions from any article plus a daily news scan for probable questions, verified ethics examples, daily PYQ drills with optional Google Sheets tracking, and back-tested PYQ topic prediction. Covers GS 1-4, Essay, and the Anthropology, History and Geography optionals.",
   "author": {
     "name": "Srinath Jheddu",

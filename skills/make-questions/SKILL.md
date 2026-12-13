@@ -1,6 +1,6 @@
 ---
 name: make-questions
-description: Creates UPSC Mains-pattern questions — from an article, editorial, PIB release or topic the user gives, mapped to every applicable paper (GS 1-4, Essay, and the Anthropology, History or Geography optional), each with marks, word limit and a demand key. Also runs a daily news scan of the last 24 hours and turns UPSC-relevant developments into probable Mains 2027 questions ranked by PYQ trends. Use for "/make-questions", "make questions from this article", "frame mains questions on", "today's probable questions", "daily news to questions".
+description: Creates UPSC Mains-pattern questions — from an article, editorial, PIB release or topic the user gives, mapped to every applicable paper (GS 1-4, Essay, and the Anthropology, History or Geography optional), each with marks, word limit and a demand key. Also runs a daily news scan of the last 24 hours and turns UPSC-relevant developments into probable Mains 2027 questions ranked by PYQ trends. Can also set the daily scan up as a recurring scheduled task. Use for "/make-questions", "make questions from this article", "frame mains questions on", "today's probable questions", "daily news to questions", "run the scan every morning".
 ---
 
 # Make UPSC Mains questions
@@ -37,6 +37,10 @@ Two modes. Both must read like questions UPSC itself would set — not coaching-
 4. **Write questions** only for High and Medium items: one question family per item (static · analytical · trigger angle), each tagged with paper, marks and hidden-demand device if any. Watchlist items get one line each.
 5. **Log (optional)**: if a tracker is in use, append High/Medium items to `Predictions` (Run_Date, Target_Year = 2027, Paper, Micro_Topic, Tier, Rationale, Times_Asked, Last_Asked, Current_Trigger, Question_Family) and every generated question to `Question_Bank`.
 6. Never present a probable question as a prediction of the actual paper. Say "likely topic and angle".
+
+## Mode C — Schedule the daily scan
+
+When the user wants Mode B to run automatically, follow `references/daily-scan-task.md`: create a scheduled task (default 7:00 AM in the user's time zone, every day) whose prompt contains the full Mode B instructions, so each run works on its own.
 
 ## Output format (both modes)
 
