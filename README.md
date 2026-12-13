@@ -1,4 +1,4 @@
-# Smash PYQ — UPSC Mains Mentor
+# Scutoid IAS Mains Mentor
 
 A Claude plugin for UPSC Civil Services **Mains** aspirants and mentors. It evaluates answers the way a strict examiner would, shows what a topper would have written, drills previous-year questions (PYQs) daily, and predicts likely topics for the next Mains with a method that is tested against past papers before you trust it.
 
@@ -27,8 +27,8 @@ Covers **GS 1–4, Essay**, and the **Anthropology, History and Geography** opti
 In Claude Code:
 
 ```
-/plugin marketplace add Srinathjheddu/smash-pyq-mains-mentor
-/plugin install smash-pyq-mains-mentor@smash-pyq
+/plugin marketplace add Srinathjheddu/scutoid-ias-mains-mentor
+/plugin install scutoid-ias-mains-mentor@scutoid-ias
 ```
 
 ## What it connects to and what it sends
