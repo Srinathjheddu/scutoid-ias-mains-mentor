@@ -39,6 +39,10 @@ In Claude Code:
 
 The plugin contains no scripts, hooks or servers, sends no data to any service other than the connectors above, and stores nothing outside your own Google account. Use first names or nicknames for students.
 
+## Privacy
+
+See the [Privacy Policy](PRIVACY.md). In short: the author receives no data; anything the plugin saves stays in your own Google account.
+
 ## Customise
 
 The marking scale lives in `skills/mains-style-guide/references/scoring-calibration.md`. Mentors can tune the band ranges after checking a few answers whose real marks are known.
